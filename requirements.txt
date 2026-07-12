@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+deepface
+tensorflow
+tf-keras
+opencv-python
+numpy
+pillow
+pandas
+retina-face
